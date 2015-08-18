@@ -1,0 +1,3 @@
+Welcome to the SAQA wiki!
+
+SAQA work for conducting linked data quality assessment by evaluating the quality of linked data without involving an ontology.
